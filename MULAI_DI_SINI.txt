@@ -1,0 +1,15 @@
+SIKASU — MULAI DARI SINI
+
+1. Ekstrak ZIP.
+2. Buat repository baru di https://github.com/new.
+3. Upload SEMUA isi folder ke root repository, termasuk assets/ dan .streamlit/.
+4. Pastikan app.py, dashboard.py, database.py, requirements.txt terlihat di root.
+5. Buka https://share.streamlit.io, buat aplikasi dari repository, pilih app.py.
+6. Di Advanced settings > Secrets masukkan connection string Neon:
+   NEON_DATABASE_URL = "postgresql://USERNAME:PASSWORD@HOST/DBNAME?sslmode=require"
+7. Deploy.
+8. Di sidebar pilih Database Neon, pilih tabel/view atau Query SQL khusus.
+9. Petakan kolom kabupaten, kecamatan, produksi, tahun, serta satuan.
+
+Jika ingin mencoba tampilan dahulu, pilih Data contoh. Data tersebut simulasi, bukan data resmi.
+Jangan pernah mengunggah password database ke GitHub.
