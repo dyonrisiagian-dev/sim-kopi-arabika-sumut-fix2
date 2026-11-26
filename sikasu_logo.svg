@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+<title id="title">SIKASU - Sistem Informasi Kopi Arabika Sumatera Utara</title>
+<desc id="desc">Logo biji dan buah kopi Arabika dengan daun hijau.</desc>
+<defs>
+ <linearGradient id="bean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A64B35"/><stop offset="1" stop-color="#6F3027"/></linearGradient>
+</defs>
+<g transform="translate(22 18)">
+ <path d="M104 50 C62 4 26 27 45 68 C59 94 83 93 104 76" fill="#527A4E"/>
+ <path d="M120 54 C145 4 191 15 174 60 C164 86 143 91 120 76" fill="#789B58"/>
+ <path d="M110 76 C73 62 42 89 53 135 C63 180 104 205 137 180 C173 152 159 95 110 76Z" fill="url(#bean)"/>
+ <path d="M112 87 C92 114 96 155 124 181" fill="none" stroke="#F0D6A5" stroke-width="7" stroke-linecap="round"/>
+ <path d="M103 73 C98 57 100 43 111 30" fill="none" stroke="#365C3F" stroke-width="7" stroke-linecap="round"/>
+ <path d="M52 145 C34 126 23 142 36 160 C49 177 66 169 67 158" fill="#B85A3E"/>
+</g>
+<text x="230" y="132" font-family="Arial,Helvetica,sans-serif" font-size="106" font-weight="800" letter-spacing="4" fill="#254B35">SIKASU</text>
+<text x="235" y="184" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="600" letter-spacing=".4" fill="#6C4B37">Sistem Informasi Kopi Arabika</text>
+<text x="235" y="220" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="500" letter-spacing="2" fill="#6C4B37">SUMATERA UTARA</text>
+</svg>
